@@ -7,14 +7,20 @@ home: true
     <p class="eyebrow">Postdoctoral Fellow · UT Austin</p>
     <h1>Understanding heat.<br><span>Advancing materials.</span></h1>
     <p class="lede">I’m Yitian Wang. I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
-    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="text-link" href="{{ '/contact/' | relative_url }}">Get in touch <span aria-hidden="true">↗</span></a></div>
+    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="text-link" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
   </div>
-  <aside class="impact" aria-label="Research at a glance">
-    <div><strong class="metric">6</strong><span>First-author journal papers</span></div>
-    <div><strong>Neutron-scattering leadership</strong><span>Two successful beam time proposals; experiments at ORNL’s HFIR and SNS.</span></div>
-    <div><strong>~7 research groups</strong><span>Collaboration across universities and national laboratories.</span></div>
-  </aside>
+  <figure class="hero-figure">
+    <a href="{{ '/publications/' | relative_url }}" aria-label="View publications featuring LLZTO research">
+      <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" width="2000" height="1055" alt="LLZTO crystal structure, photographs of grown single crystals, and measurements of composition and thermal conductivity.">
+    </a>
+    <figcaption>LLZTO solid electrolyte: from growing single crystals to measuring how they conduct heat.</figcaption>
+  </figure>
 </section>
+<aside class="impact" aria-label="Research at a glance">
+  <div><strong>6 first-author papers</strong><span>Peer-reviewed journal publications.</span></div>
+  <div><strong>2 successful beam time proposals</strong><span>Neutron experiments at ORNL’s HFIR and SNS.</span></div>
+  <div><strong>~7 research groups</strong><span>Collaborations across universities and national laboratories.</span></div>
+</aside>
 <section class="home-section" aria-labelledby="research-heading">
   <div class="section-heading"><div><p class="eyebrow">Research highlights</p><h2 id="research-heading">From atomic motion to heat flow</h2></div><a class="text-link" href="{{ '/research/' | relative_url }}">Research details →</a></div>
   <div class="research-grid">
