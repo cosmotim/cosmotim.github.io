@@ -10,7 +10,7 @@ home: true
     </div>
     <h1>Understanding heat.<br><span>Advancing materials.</span></h1>
     <p class="lede">I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
-    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Semiconductor résumé (PDF) <span aria-hidden="true">↓</span></a></div>
+    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Résumé (PDF) <span aria-hidden="true">↓</span></a></div>
   </div>
   <aside class="impact" aria-label="Research at a glance">
     <div><strong class="metric">6</strong><span>First-author journal papers</span></div>
