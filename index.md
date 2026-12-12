@@ -46,5 +46,5 @@ home: true
   <div class="section-heading"><div><p class="eyebrow">Media & recognition</p><h2 id="media-heading">Research in the news</h2></div></div>
   {% include media.html %}
 </section>
-<section class="home-section documents-strip" aria-labelledby="documents-heading"><p class="eyebrow">Documents</p><h2 id="documents-heading">Background, in brief or in full</h2>{% include documents.html %}</section>
+<section class="home-section documents-strip" aria-labelledby="documents-heading"><p class="eyebrow">Documents</p><h2 id="documents-heading">Background, in full or in brief</h2>{% include documents.html %}</section>
 <section class="contact-panel" aria-labelledby="contact-heading"><div><p class="eyebrow">Contact</p><h2 id="contact-heading">Let’s connect.</h2><p>Interested in thermal transport, solid electrolytes, or a research collaboration?</p></div><div class="button-row"><a class="button button-primary" href="https://www.linkedin.com/in/tim-wang-yitian/">LinkedIn <span aria-hidden="true">↗</span></a><a class="button" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a><a class="button" href="https://github.com/cosmotim">GitHub <span aria-hidden="true">↗</span></a></div></section>
