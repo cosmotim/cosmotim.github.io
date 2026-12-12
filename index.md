@@ -14,8 +14,8 @@ home: true
   </div>
   <aside class="impact" aria-label="Research at a glance">
     <div><strong class="metric">6</strong><span>First-author journal papers</span></div>
-    <div><strong>Neutron-scattering leadership</strong><span>Two successful beam time proposals; experiments at ORNL’s HFIR and SNS.</span></div>
-    <div><strong>~7 research groups</strong><span>Collaboration across universities and national laboratories.</span></div>
+    <div><strong class="metric">2</strong><span>Successful beam time proposals; experiments at ORNL’s HFIR and SNS.</span></div>
+    <div><strong class="metric">7</strong><span>Research groups collaborating across universities and national laboratories.</span></div>
   </aside>
 </section>
 <section class="home-section" aria-labelledby="research-heading">
