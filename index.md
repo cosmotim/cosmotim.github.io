@@ -7,7 +7,7 @@ home: true
     <p class="eyebrow">Postdoctoral Fellow · UT Austin</p>
     <h1>Understanding heat.<br><span>Advancing materials.</span></h1>
     <p class="lede">I’m Yitian Wang. I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
-    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="text-link" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
+    <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Semiconductor résumé (PDF) <span aria-hidden="true">↓</span></a><a class="text-link" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
   </div>
   <img class="hero-portrait" src="{{ '/assets/images/yitian-wang.webp' | relative_url }}" width="720" height="720" alt="Yitian Wang" fetchpriority="high">
 </section>
@@ -18,12 +18,17 @@ home: true
 </aside>
 <section class="home-section" aria-labelledby="research-heading">
   <div class="section-heading"><div><p class="eyebrow">Research highlights</p><h2 id="research-heading">From atomic motion to heat flow</h2></div><a class="text-link" href="{{ '/research/' | relative_url }}">Research details →</a></div>
-  <figure class="research-figure">
-    <a href="{{ '/publications/' | relative_url }}" aria-label="View publications featuring LLZTO research">
-      <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="2000" height="1055" alt="LLZTO crystal structure, photographs of grown single crystals, and measurements of composition and thermal conductivity.">
-    </a>
-    <figcaption>LLZTO solid electrolyte: from growing single crystals to measuring how they conduct heat.</figcaption>
-  </figure>
+  <article class="crystal-study" aria-labelledby="crystal-heading">
+    <p class="eyebrow">Case study · Crystal growth</p>
+    <h3 id="crystal-heading">Growing crystals large enough for neutron measurements</h3>
+    <p>Why does a crystalline solid electrolyte conduct heat more like glass? A powder measurement averages over crystal orientations. To track how atomic vibrations travel in different directions, we needed a crystal we could align with the neutron beam.</p>
+    <figure class="research-figure">
+      <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="2000" height="1055" alt="LLZTO crystal structure, photographs of the grown crystals, and thermal conductivity plotted against temperature.">
+      <figcaption>From crystal growth to thermal measurements in LLZTO, a garnet solid electrolyte. Figure 1, Wang et al., <i>PRX Energy</i> (2025), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+    </figure>
+    <p>I built a floating-zone growth process that produced centimeter-scale LLZTO single crystals. At Oak Ridge, I led neutron-scattering experiments to map how the vibration frequencies changed with direction and wavelength. Together with calculations, those measurements helped us explain why heat travels so poorly through this ordered material.</p>
+    <a class="text-link" href="https://doi.org/10.1103/6wj2-kzhh">Read the study in <i>PRX Energy</i> →</a>
+  </article>
   <div class="research-grid">
     <article class="research-card"><span class="card-number">01 / Transport</span><h3>Heat in solid electrolytes</h3><p>Investigating how phonons and diffusons carry heat in lithium- and sodium-ion conductors.</p></article>
     <article class="research-card"><span class="card-number">02 / Crystal growth</span><h3>Crystals that enable discovery</h3><p>Built a floating-zone growth workflow for centimeter-scale LLZTO single crystals.</p></article>
