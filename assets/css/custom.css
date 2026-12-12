@@ -34,10 +34,13 @@ nav a, nav a:visited { text-decoration: none; font-size: .9rem; color: var(--mut
 nav a:hover, nav a[aria-current='page'] { color: var(--accent); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .5rem; }
 .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .14em; font-size: .78rem; font-weight: 650; margin: 0 0 .8rem; }
 .lede { color: var(--muted); font-size: 1.15rem; line-height: 1.75; max-width: 42rem; }
-.hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 4rem; padding-block: 4.5rem; }
+.hero { padding-block: clamp(2rem, 5vw, 4rem); }
 .hero h1 span { color: var(--accent); }
 .hero .lede { max-width: 37rem; margin-bottom: 1.8rem; }
-.hero-portrait { display: block; width: clamp(7rem, 15vw, 11rem); max-width: 100%; height: auto; justify-self: center; border-radius: 8px; }
+.hero-profile { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; }
+.hero-profile strong { font: 1.5rem/1.2 var(--serif); }
+.hero-profile .eyebrow { margin: .25rem 0 0; }
+.hero-portrait { width: clamp(4rem, 8vw, 6rem); height: auto; flex: none; border: 1px solid var(--line); border-radius: 50%; }
 .research-figure { max-width: 48rem; margin: 0 auto 1.5rem; min-width: 0; padding: clamp(.8rem, 2vw, 1.5rem); background: var(--surface); border: 1px solid var(--line); border-radius: 5px; }
 .crystal-study { max-width: 48rem; margin: 0 auto 2.5rem; }
 .crystal-study > p:not(.eyebrow) { max-width: 72ch; }
@@ -110,7 +113,6 @@ th { background: var(--surface); }
   .nav-shell { flex-direction: column; align-items: flex-start; gap: .4rem; padding-block: 1rem .6rem; }
   .wordmark span { display: inline; margin-left: .8rem; }
   nav { width: 100%; justify-content: space-between; gap: 1rem; }
-  .hero { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem; }
 }
 @media (max-width: 700px) {
   .publication-feature { grid-template-columns: 1fr; gap: 1.2rem; }
@@ -118,7 +120,7 @@ th { background: var(--surface); }
   .container, .nav-shell { width: calc(100% - 2.5rem); }
   nav { flex-wrap: wrap; justify-content: flex-start; gap: .1rem 1.1rem; }
   nav a { padding-block: .4rem; font-size: .875rem; }
-  .hero { grid-template-columns: 1fr; padding-block: 2.7rem; }
+  .hero { padding-block: 2rem; }
   .impact { grid-template-columns: 1fr; }
   .hero h1 { font-size: clamp(2.5rem, 8vw, 3.5rem); }
   .section-heading { align-items: flex-start; flex-direction: column; gap: .7rem; }

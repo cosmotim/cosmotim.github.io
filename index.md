@@ -4,12 +4,14 @@ home: true
 ---
 <section class="hero">
   <div>
-    <p class="eyebrow">Postdoctoral Fellow · UT Austin</p>
+    <div class="hero-profile">
+      <img class="hero-portrait" src="{{ '/assets/images/yitian-wang.webp' | relative_url }}" width="96" height="96" alt="" fetchpriority="high">
+      <div><strong>Yitian Wang</strong><p class="eyebrow">Postdoctoral Fellow · UT Austin</p></div>
+    </div>
     <h1>Understanding heat.<br><span>Advancing materials.</span></h1>
-    <p class="lede">I’m Yitian Wang. I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
+    <p class="lede">I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
     <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Semiconductor résumé (PDF) <span aria-hidden="true">↓</span></a><a class="text-link" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
   </div>
-  <img class="hero-portrait" src="{{ '/assets/images/yitian-wang.webp' | relative_url }}" width="176" height="176" alt="Yitian Wang" fetchpriority="high">
 </section>
 <aside class="impact" aria-label="Research at a glance">
   <div><strong>6 first-author papers</strong><span>Peer-reviewed journal publications.</span></div>
