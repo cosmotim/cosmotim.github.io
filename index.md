@@ -9,7 +9,7 @@ home: true
     <p class="lede">I’m Yitian Wang. I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
     <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Semiconductor résumé (PDF) <span aria-hidden="true">↓</span></a><a class="text-link" href="https://scholar.google.com/citations?user=IDgt4cwAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
   </div>
-  <img class="hero-portrait" src="{{ '/assets/images/yitian-wang.webp' | relative_url }}" width="720" height="720" alt="Yitian Wang" fetchpriority="high">
+  <img class="hero-portrait" src="{{ '/assets/images/yitian-wang.webp' | relative_url }}" width="176" height="176" alt="Yitian Wang" fetchpriority="high">
 </section>
 <aside class="impact" aria-label="Research at a glance">
   <div><strong>6 first-author papers</strong><span>Peer-reviewed journal publications.</span></div>
@@ -23,7 +23,7 @@ home: true
     <h3 id="crystal-heading">Growing crystals large enough for neutron measurements</h3>
     <p>Why does a crystalline solid electrolyte conduct heat more like glass? A powder measurement averages over crystal orientations. To track how atomic vibrations travel in different directions, we needed a crystal we could align with the neutron beam.</p>
     <figure class="research-figure">
-      <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="2000" height="1055" alt="LLZTO crystal structure, photographs of the grown crystals, and thermal conductivity plotted against temperature.">
+      <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="768" height="405" style="max-width:100%;height:auto" alt="LLZTO crystal structure, photographs of the grown crystals, and thermal conductivity plotted against temperature.">
       <figcaption>From crystal growth to thermal measurements in LLZTO, a garnet solid electrolyte. Figure 1, Wang et al., <i>PRX Energy</i> (2025), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
     </figure>
     <p>I built a floating-zone growth process that produced centimeter-scale LLZTO single crystals. At Oak Ridge, I led neutron-scattering experiments to map how the vibration frequencies changed with direction and wavelength. Together with calculations, those measurements helped us explain why heat travels so poorly through this ordered material.</p>
