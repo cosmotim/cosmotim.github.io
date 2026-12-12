@@ -12,12 +12,12 @@ home: true
     <p class="lede">I study thermal transport and lattice dynamics in functional oxides and solid-state ionic conductors, connecting crystal growth, neutron scattering, and modeling.</p>
     <div class="button-row"><a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research <span aria-hidden="true">→</span></a><a class="button" href="{{ '/CV_Latex/Resume_Semiconductor_General.pdf' | relative_url }}" download>Semiconductor résumé (PDF) <span aria-hidden="true">↓</span></a></div>
   </div>
+  <aside class="impact" aria-label="Research at a glance">
+    <div><strong class="metric">6</strong><span>First-author journal papers</span></div>
+    <div><strong>Neutron-scattering leadership</strong><span>Two successful beam time proposals; experiments at ORNL’s HFIR and SNS.</span></div>
+    <div><strong>~7 research groups</strong><span>Collaboration across universities and national laboratories.</span></div>
+  </aside>
 </section>
-<aside class="impact" aria-label="Research at a glance">
-  <div><strong>6 first-author papers</strong><span>Peer-reviewed journal publications.</span></div>
-  <div><strong>2 successful beam time proposals</strong><span>Neutron experiments at ORNL’s HFIR and SNS.</span></div>
-  <div><strong>~7 research groups</strong><span>Collaborations across universities and national laboratories.</span></div>
-</aside>
 <section class="home-section" aria-labelledby="research-heading">
   <div class="section-heading"><div><p class="eyebrow">Research highlights</p><h2 id="research-heading">From atomic motion to heat flow</h2></div><a class="text-link" href="{{ '/research/' | relative_url }}">Research details →</a></div>
   <article class="crystal-study" aria-labelledby="crystal-heading">
