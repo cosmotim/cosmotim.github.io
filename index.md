@@ -22,14 +22,13 @@ home: true
   <div class="section-heading"><div><p class="eyebrow">Research highlights</p><h2 id="research-heading">From atomic motion to heat flow</h2></div><a class="text-link" href="{{ '/research/' | relative_url }}">Research details →</a></div>
   <article class="crystal-study" aria-labelledby="crystal-heading">
     <p class="eyebrow">Case study · Crystal growth</p>
-    <h3 id="crystal-heading">Growing crystals large enough for neutron measurements</h3>
-    <p>Why does a crystalline solid electrolyte conduct heat more like glass? A powder measurement averages over crystal orientations. To track how atomic vibrations travel in different directions, we needed a crystal we could align with the neutron beam.</p>
+    <h3 id="crystal-heading">What powder measurements miss</h3>
+    <p>Powder measurements average over all crystal orientations. I grew LLZTO single crystals so we could see how atomic vibrations vary with direction.</p>
     <figure class="research-figure">
       <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="768" height="405" style="max-width:100%;height:auto" alt="LLZTO crystal structure, photographs of the grown crystals, and thermal conductivity plotted against temperature.">
       <figcaption>From crystal growth to thermal measurements in LLZTO, a garnet solid electrolyte. Figure 1, Wang et al., <i>PRX Energy</i> (2025), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
     </figure>
-    <p>I built a floating-zone growth process that produced centimeter-scale LLZTO single crystals. At Oak Ridge, I led neutron-scattering experiments to map how the vibration frequencies changed with direction and wavelength. Together with calculations, those measurements helped us explain why heat travels so poorly through this ordered material.</p>
-    <a class="text-link" href="https://doi.org/10.1103/6wj2-kzhh">Read the study in <i>PRX Energy</i> →</a>
+    <a class="text-link" href="https://doi.org/10.1103/6wj2-kzhh">Read about glasslike heat transport in <i>PRX Energy</i> →</a>
   </article>
   <div class="research-grid">
     <article class="research-card"><span class="card-number">01 / Transport</span><h3>Heat in solid electrolytes</h3><p>Investigating how phonons and diffusons carry heat in lithium- and sodium-ion conductors.</p></article>
