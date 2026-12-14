@@ -23,7 +23,7 @@ home: true
   <article class="crystal-study" aria-labelledby="crystal-heading">
     <p class="eyebrow">Case study · Crystal growth</p>
     <h3 id="crystal-heading">What powder measurements miss</h3>
-    <p>Powder measurements average over all crystal orientations. I grew LLZTO single crystals so we could see how atomic vibrations vary with direction.</p>
+    <p>Polycrystalline measurements average over all crystal orientations. I grew LLZTO single crystals so we could fully resolve atomic vibrations energy.</p>
     <figure class="research-figure">
       <img src="{{ '/assets/images/publications/prx-figure-1.webp' | relative_url }}" loading="lazy" width="768" height="405" style="max-width:100%;height:auto" alt="LLZTO crystal structure, photographs of the grown crystals, and thermal conductivity plotted against temperature.">
       <figcaption>From crystal growth to thermal measurements in LLZTO, a garnet solid electrolyte. Figure 1, Wang et al., <i>PRX Energy</i> (2025), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
